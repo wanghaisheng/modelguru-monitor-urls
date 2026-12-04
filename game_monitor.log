@@ -1924,3 +1924,6 @@ aiohttp.client_exceptions.ClientConnectionError: Connection lost: [SSL: APPLICAT
 2026-12-03 14:00:57,124 - INFO - Monitoring nomal url https://www.google.com/search?q=site%3Ahttps%3A//huggingface.co/models/&tbs=qdr%3Ad&num=100&start=0 for 24h, page 1
 2026-12-03 14:00:57,126 - INFO - Monitoring https://huggingface.co/models/ for 24h, page 1
 2026-12-03 14:00:59,566 - INFO - No more results found for https://huggingface.co/models/ on page 1
+2026-12-04 20:00:24,043 - INFO - Monitoring nomal url https://www.google.com/search?q=site%3Ahttps%3A//huggingface.co/models/&tbs=qdr%3Ad&num=100&start=0 for 24h, page 1
+2026-12-04 20:00:24,043 - INFO - Monitoring https://huggingface.co/models/ for 24h, page 1
+2026-12-04 20:00:27,615 - INFO - No more results found for https://huggingface.co/models/ on page 1
